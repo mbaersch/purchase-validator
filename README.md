@@ -4,6 +4,8 @@
 
 Validates last purchase event and pushes results to dataLayer 
 
+[![Template Status](https://img.shields.io/badge/Community%20Template%20Gallery%20Status-published-green)](https://tagmanager.google.com/gallery/#/owners/mbaersch/templates/purchase-validator) ![Repo Size](https://img.shields.io/github/repo-size/mbaersch/purchase-validator) ![License](https://img.shields.io/github/license/mbaersch/purchase-validator)
+
 ---
 
 ## Usage 
